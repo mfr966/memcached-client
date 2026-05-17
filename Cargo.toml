@@ -3,6 +3,7 @@ name = "memcached-client"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
+authors = [ "Michael Fromme <fromme@netea.de>"]
 
 [dependencies]
 anyhow = "1.0.98"
