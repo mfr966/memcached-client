@@ -170,3 +170,11 @@ A Unix-style manual page document is available in:
 ```text
 memcached-client.1.md
 ```
+
+# License
+
+(c) 2026 netea GmbH, Hannover, Germany
+
+Released under the MIT license.
+
+Build and tested with the help of AI tools.
